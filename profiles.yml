@@ -1,0 +1,12 @@
+parcel:
+  target: local
+  outputs:
+    local:
+      type: postgres
+      host: "{{ env_var('PGHOST','127.0.0.1') }}"
+      port: "{{ env_var('PGPORT','55432') | int }}"
+      user: "{{ env_var('PGUSER','postgres') }}"
+      password: "{{ env_var('PGPASSWORD','local-demo') }}"
+      dbname: "{{ env_var('PGDATABASE','parcel') }}"
+      schema: analytics
+      threads: 2

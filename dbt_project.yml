@@ -1,0 +1,6 @@
+name: parcel
+version: 1.0.0
+profile: parcel
+models:
+  parcel:
+    +materialized: table
